@@ -3,6 +3,6 @@ layout: default
 title: Home
 ---
 
-# Hi, I'm [Name]
+# Hi, this is Frxctose
 
-Short intro about what you do.
+Frxctose FLINTA focused party 
