@@ -5,12 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ page.title }} | {{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  <!--fonts-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Flavors&family=Unkempt:wght@400;700&display=swap"
+  rel="stylesheet">
+
+
 </head>
-<body>
-  {% include nav.html %}
+<body class="{% if page.url == '/' %}is-home{% else %}has-sidebar{% endif %}">
+
+  {% unless page.url == '/' %}
+    {% include nav.html %}
+  {% endunless %}
+
   <main>
     {{ content }}
   </main>
-  {% include footer.html %}
 </body>
 </html>

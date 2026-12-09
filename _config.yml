@@ -2,3 +2,10 @@ title: Frxctose
 description: Frxctose FLINTA focused party 
 baseurl: "/frxctose"
 url: "https://haider-timur.github.io"
+
+
+collections:
+  events:
+    output: true
+    permalink: /:collection/:path/
+
