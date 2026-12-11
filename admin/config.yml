@@ -20,7 +20,7 @@ collections:
   - name: events
     label: Events
     label_singular: Event
-    folder: /events/events
+    folder: /events/event
     fields:
       - { label: Title, name: title, widget: string }
       - { label: Date, name: date, widget: datetime, type: date }
