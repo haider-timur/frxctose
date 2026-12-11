@@ -11,7 +11,7 @@ collections:
   - name: posts
     label: Posts
     label_singular: Post
-    folder: /blog/posts
+    folder: /_blog/
     fields:
       - { label: Title, name: title, widget: string }
       - { label: Date, name: date, widget: datetime, type: date }
@@ -20,7 +20,7 @@ collections:
   - name: events
     label: Events
     label_singular: Event
-    folder: /events/event
+    folder: /_events/
     fields:
       - { label: Title, name: title, widget: string }
       - { label: Date, name: date, widget: datetime, type: date }
